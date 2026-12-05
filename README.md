@@ -1,0 +1,179 @@
+# 📘 Bitácora de Misiones – Etapa Productiva
+
+**Nombre:** Johan Cepeda  
+**Programa:** SER  
+**Proyecto:** Sprint de competencias profesionales  
+**Inicio:** 4 de diciembre de 2026
+
+---
+
+## 🎯 Propósito de la bitácora
+
+Esta bitácora tiene como propósito registrar mi aprendizaje y evolución durante las ocho misiones de preparación para la etapa productiva.
+
+En cada misión reflexionaré sobre los conocimientos adquiridos, su aplicación en situaciones reales y los compromisos que asumiré como futuro profesional del desarrollo de software.
+
+---
+
+# 💻 Reflexión inicial
+
+## ¿Qué es para mí ser un profesional ético en el mundo del software?
+
+Para mí, ser un profesional ético en el mundo del software significa desarrollar tecnología con responsabilidad, honestidad y respeto hacia las personas que harán uso de ella. No se trata únicamente de escribir código o crear aplicaciones que funcionen correctamente, sino de comprender que nuestras decisiones como desarrolladores pueden tener un impacto en la sociedad.
+
+Considero que un profesional ético debe proteger la información y la privacidad de los usuarios, garantizar la seguridad de los sistemas, actuar con transparencia y evitar utilizar sus conocimientos para causar daño o perjudicar a otras personas. También implica reconocer los propios errores, respetar el trabajo de los demás, cumplir los compromisos y mantener una actitud de aprendizaje constante.
+
+En definitiva, quiero ser un profesional que no solo se destaque por sus conocimientos técnicos, sino también por sus valores. Al desarrollar software, mi objetivo debe ser crear soluciones útiles, seguras, inclusivas y confiables que contribuyan positivamente a la vida de las personas.
+
+---
+
+# 🚀 Bitácora de misiones
+
+## 🟢 Misión 1 – Ética
+**Fecha:** 4 de diciembre de 2026  
+**Estado:** Completada
+
+### 1. ¿Qué aprendí?
+
+Aprendí que ser un profesional ético en el mundo del software va mucho más allá de tener conocimientos técnicos o desarrollar aplicaciones funcionales. Implica actuar con responsabilidad, honestidad y respeto, entendiendo que nuestras decisiones como desarrolladores pueden afectar directamente a otras personas.
+
+También comprendí la importancia de proteger la información y la privacidad de los usuarios, garantizar la seguridad de los sistemas, respetar la propiedad intelectual y reconocer nuestros errores. La ética profesional consiste en utilizar nuestros conocimientos para construir soluciones que aporten positivamente a la sociedad y no generen perjuicios.
+
+### 2. ¿Cómo lo apliqué?
+
+Puedo aplicar estos principios en mis proyectos de desarrollo mediante el manejo responsable de la información, la protección de los datos de los usuarios y la validación adecuada de los sistemas que construyo.
+
+También lo aplico respetando el trabajo de otros desarrolladores, utilizando correctamente los recursos y herramientas disponibles, documentando mis proyectos con transparencia y asumiendo la responsabilidad de corregir los errores que pueda cometer durante el proceso de desarrollo.
+
+### 3. ¿A qué me comprometo?
+
+Me comprometo a ejercer mi profesión con honestidad, responsabilidad y respeto, teniendo siempre presente que detrás de cada aplicación o sistema existen personas que confían en la tecnología que desarrollamos.
+
+Me comprometo a proteger la privacidad de los usuarios, desarrollar soluciones seguras, respetar la propiedad intelectual, mantenerme en constante aprendizaje y utilizar mis conocimientos tecnológicos de manera responsable.
+
+**Commit:** `docs: agrega bitácora de misión 1 - ética`
+
+---
+
+## ⚪ Misión 2 – Liderazgo
+**Fecha:** 7 de diciembre de 2026  
+**Estado:** Pendiente
+
+### 1. ¿Qué aprendí?
+_Pendiente de completar._
+
+### 2. ¿Cómo lo apliqué?
+_Pendiente de completar._
+
+### 3. ¿A qué me comprometo?
+_Pendiente de completar._
+
+**Commit:** Pendiente.
+
+---
+
+## ⚪ Misión 3 – Trabajo en equipo
+**Fecha:** 9 de diciembre de 2026  
+**Estado:** Pendiente
+
+### 1. ¿Qué aprendí?
+_Pendiente de completar._
+
+### 2. ¿Cómo lo apliqué?
+_Pendiente de completar._
+
+### 3. ¿A qué me comprometo?
+_Pendiente de completar._
+
+**Commit:** Pendiente.
+
+---
+
+## ⚪ Misión 4 – Comunicación eficaz
+**Fecha:** 10 de diciembre de 2026  
+**Estado:** Pendiente
+
+### 1. ¿Qué aprendí?
+_Pendiente de completar._
+
+### 2. ¿Cómo lo apliqué?
+_Pendiente de completar._
+
+### 3. ¿A qué me comprometo?
+_Pendiente de completar._
+
+**Commit:** Pendiente.
+
+---
+
+## ⚪ Misión 5 – Resolución de problemas
+**Fecha:** 11 de diciembre de 2026  
+**Estado:** Pendiente
+
+### 1. ¿Qué aprendí?
+_Pendiente de completar._
+
+### 2. ¿Cómo lo apliqué?
+_Pendiente de completar._
+
+### 3. ¿A qué me comprometo?
+_Pendiente de completar._
+
+**Commit:** Pendiente.
+
+---
+
+## ⚪ Misión 6 – Inteligencia emocional
+**Fecha:** 14 de diciembre de 2026  
+**Estado:** Pendiente
+
+### 1. ¿Qué aprendí?
+_Pendiente de completar._
+
+### 2. ¿Cómo lo apliqué?
+_Pendiente de completar._
+
+### 3. ¿A qué me comprometo?
+_Pendiente de completar._
+
+**Commit:** Pendiente.
+
+---
+
+## ⚪ Misión 7 – Adaptabilidad
+**Fecha:** 15 de diciembre de 2026  
+**Estado:** Pendiente
+
+### 1. ¿Qué aprendí?
+_Pendiente de completar._
+
+### 2. ¿Cómo lo apliqué?
+_Pendiente de completar._
+
+### 3. ¿A qué me comprometo?
+_Pendiente de completar._
+
+**Commit:** Pendiente.
+
+---
+
+## ⚪ Misión 8 – Release 1.0
+**Fecha:** 16 de diciembre de 2026  
+**Estado:** Pendiente
+
+### 1. ¿Qué aprendí?
+_Pendiente de completar._
+
+### 2. ¿Cómo lo apliqué?
+_Pendiente de completar._
+
+### 3. ¿A qué me comprometo?
+_Pendiente de completar._
+
+**Commit:** Pendiente.
+
+---
+
+# 🏁 Reflexión final
+
+_Espacio reservado para integrar los aprendizajes de las ocho misiones y presentar mi versión profesional 1.0._
