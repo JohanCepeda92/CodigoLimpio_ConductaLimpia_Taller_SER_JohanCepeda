@@ -51,25 +51,42 @@ Me comprometo a ejercer mi profesión con honestidad, responsabilidad y respeto,
 
 Me comprometo a proteger la privacidad de los usuarios, desarrollar soluciones seguras, respetar la propiedad intelectual, mantenerme en constante aprendizaje y utilizar mis conocimientos tecnológicos de manera responsable.
 
-**Commit:** `docs: agrega bitácora de misión 1 - ética`
+**Commit:** `docs: crea README inicial de bitácora`
 
 ---
 
-## ⚪ Misión 2 – Liderazgo
+## 🟢 Misión 2 – Liderazgo
 **Fecha:** 7 de diciembre de 2026  
-**Estado:** Pendiente
+**Estado:** Completada  
+**Estilo predominante:** Democrático
 
 ### 1. ¿Qué aprendí?
-_Pendiente de completar._
+
+Aprendí que el liderazgo democrático consiste en orientar y motivar a un equipo mediante la participación, la comunicación y la colaboración. Un buen líder no necesariamente es quien da órdenes o toma todas las decisiones, sino quien sabe escuchar, valorar las opiniones de los demás y construir soluciones en conjunto.
+
+También comprendí que el liderazgo no depende de tener un cargo o una posición superior, sino de la iniciativa, la responsabilidad y la capacidad de influir positivamente en las personas.
 
 ### 2. ¿Cómo lo apliqué?
-_Pendiente de completar._
+
+Lo apliqué al realizar el autodiagnóstico de liderazgo, mediante el cual identifiqué mi estilo predominante como democrático. Esta actividad me permitió reflexionar sobre la importancia de escuchar diferentes puntos de vista, respetar las opiniones de mis compañeros y buscar acuerdos cuando se trabaja en equipo.
+
+También comprendí que puedo aportar a un grupo tomando la iniciativa, compartiendo mis ideas y ayudando a encontrar soluciones sin necesidad de imponer mis decisiones.
 
 ### 3. ¿A qué me comprometo?
-_Pendiente de completar._
 
-**Commit:** Pendiente.
+Me comprometo a fortalecer mis habilidades de comunicación, escucha y colaboración, promoviendo siempre el respeto y la participación de las personas con las que trabaje.
 
+También me comprometo a tomar la iniciativa cuando sea necesario, aportar ideas, ayudar a resolver dificultades y contribuir al cumplimiento de los objetivos del equipo, entendiendo que el liderazgo se demuestra con acciones y no únicamente con un cargo.
+
+### Situación de liderazgo sin tener un cargo
+
+Durante mi etapa productiva, podría encontrarme trabajando en un equipo de desarrollo de software donde exista un problema técnico o dificultades para organizar las tareas de un proyecto.
+
+Aunque no tenga un cargo de liderazgo, tomaría la iniciativa de reunir al equipo, escuchar las diferentes propuestas, identificar posibles soluciones y promover acuerdos para distribuir las responsabilidades de acuerdo con las habilidades de cada integrante.
+
+También haría seguimiento a los avances, ofrecería apoyo a mis compañeros y promovería una comunicación abierta para resolver los inconvenientes. De esta manera podría contribuir al cumplimiento de los objetivos comunes mediante un liderazgo basado en la participación y el trabajo colaborativo.
+
+**Commit:** `Liderazgo sin cargo: coordinar al equipo para resolver una funcionalidad`.
 ---
 
 ## ⚪ Misión 3 – Trabajo en equipo
