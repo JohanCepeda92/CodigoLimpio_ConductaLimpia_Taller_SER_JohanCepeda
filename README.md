@@ -89,20 +89,40 @@ También haría seguimiento a los avances, ofrecería apoyo a mis compañeros y 
 **Commit:** `Liderazgo sin cargo: coordinar al equipo para resolver una funcionalidad`.
 ---
 
-## ⚪ Misión 3 – Trabajo en equipo
+## 🟢 Misión 3 – Trabajo en equipo
 **Fecha:** 9 de diciembre de 2026  
-**Estado:** Pendiente
+**Estado:** Completada  
+**Enfoque:** Liderazgo y colaboración desde el rol de Scrum Master.
+
+### Mi aporte a un equipo
+
+Considero que mi principal aporte como Scrum Master sería facilitar la comunicación y la organización del equipo, promoviendo un ambiente de colaboración donde cada integrante pueda expresar sus ideas y participar en las decisiones. También aportaría ayudando a identificar dificultades, dando seguimiento a las actividades y buscando soluciones para evitar que los obstáculos afecten el cumplimiento de los objetivos.
+
+Mi intención sería mantener al equipo enfocado, motivado y comprometido con las responsabilidades compartidas, promoviendo la confianza y el respeto entre sus integrantes.
+
+### ¿Qué debo mejorar?
+
+Debo fortalecer mi capacidad para gestionar conflictos, comunicarme de manera más efectiva y mejorar la organización y el seguimiento de las actividades. También necesito desarrollar una mayor habilidad para identificar obstáculos a tiempo, escuchar activamente a los integrantes y ofrecer soluciones sin intervenir excesivamente en el trabajo individual de cada persona.
 
 ### 1. ¿Qué aprendí?
-_Pendiente de completar._
+
+Aprendí que el trabajo en equipo no consiste solamente en distribuir tareas entre diferentes personas, sino en colaborar, comunicarse y asumir responsabilidades para alcanzar un objetivo común.
+
+También comprendí que, desde el rol de Scrum Master, es importante facilitar la comunicación, promover la participación de todos los integrantes, identificar obstáculos y fomentar un ambiente de confianza. El éxito de un equipo depende tanto de las habilidades individuales como de su capacidad para trabajar de manera coordinada.
 
 ### 2. ¿Cómo lo apliqué?
-_Pendiente de completar._
+
+Lo apliqué al reflexionar sobre la importancia de la organización, la comunicación y la colaboración dentro de un equipo de desarrollo de software. Comprendí que un Scrum Master debe facilitar espacios para compartir avances, identificar dificultades y buscar soluciones de manera conjunta.
+
+También relacioné estos conocimientos con los proyectos académicos que he desarrollado en equipo, donde la distribución de responsabilidades, la comunicación y el seguimiento de las actividades son fundamentales para cumplir los objetivos.
 
 ### 3. ¿A qué me comprometo?
-_Pendiente de completar._
 
-**Commit:** Pendiente.
+Me comprometo a fortalecer mis habilidades de comunicación, liderazgo y colaboración, promoviendo siempre el respeto y la participación de todos los integrantes del equipo.
+
+También me comprometo a escuchar diferentes puntos de vista, ayudar a identificar y resolver obstáculos, cumplir con mis responsabilidades y contribuir a un ambiente de trabajo organizado y colaborativo, entendiendo que los mejores resultados se construyen mediante el esfuerzo conjunto.
+
+**Commit:** `docs: registra misión 3 - trabajo en equipo`
 
 ---
 
