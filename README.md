@@ -126,20 +126,31 @@ También me comprometo a escuchar diferentes puntos de vista, ayudar a identific
 
 ---
 
-## ⚪ Misión 4 – Comunicación eficaz
+## 🟢 Misión 4 – Comunicación eficaz
 **Fecha:** 10 de diciembre de 2026  
-**Estado:** Pendiente
+**Estado:** Completada
+
+### ¿Qué cambiaré en mi forma de comunicarme?
+
+Quiero mejorar mi comunicación siendo más claro, paciente y organizado al transmitir mis ideas. Con los clientes, procuraré utilizar un lenguaje sencillo, evitar tecnicismos innecesarios y escuchar atentamente sus necesidades para asegurarme de comprender lo que realmente esperan.
+
+Con mis compañeros, buscaré comunicar los avances, dificultades y necesidades de manera oportuna, expresar mis ideas con respeto y mantener una actitud abierta frente a las opiniones y sugerencias de los demás.
 
 ### 1. ¿Qué aprendí?
-_Pendiente de completar._
+
+Aprendí que la comunicación eficaz es fundamental para desarrollar un buen trabajo en equipo y construir relaciones de confianza con los clientes. No consiste solamente en transmitir información, sino también en saber escuchar, comprender diferentes puntos de vista y expresar las ideas de manera clara y respetuosa.
+
+También comprendí que una comunicación inadecuada puede generar malentendidos, retrasos y problemas durante el desarrollo de un proyecto.
 
 ### 2. ¿Cómo lo apliqué?
-_Pendiente de completar._
+
+Lo apliqué al reflexionar sobre la importancia de adaptar mi forma de comunicarme según la persona y la situación. Comprendí que debo utilizar un lenguaje claro con los clientes para explicar soluciones técnicas y escuchar sus necesidades, mientras que con mis compañeros debo compartir información sobre los avances, dificultades y responsabilidades de manera organizada.
 
 ### 3. ¿A qué me comprometo?
-_Pendiente de completar._
 
-**Commit:** Pendiente.
+Me comprometo a mejorar mi comunicación verbal y escrita, escuchar activamente y expresar mis ideas con claridad, respeto y seguridad. También me comprometo a mantener informados a mis compañeros sobre el progreso de las actividades, comunicar oportunamente cualquier dificultad y brindar un trato amable y profesional a los clientes.
+
+**Commit:** `docs: registra misión 4 - comunicación eficaz`
 
 ---
 
